@@ -5,6 +5,25 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.3.1](https://github.com/Flagsmith/flagsmith-backstage-plugin/compare/v0.3.0...v0.3.1) (2026-12-04)
+
+
+### CI
+
+* Keep workflows working with a read-only default GITHUB_TOKEN ([#31](https://github.com/Flagsmith/flagsmith-backstage-plugin/issues/31)) ([2b3dac9](https://github.com/Flagsmith/flagsmith-backstage-plugin/commit/2b3dac9124a6d9dfcb005ce4c8dfb62f3fb7de68))
+* Publish from a protected environment and pin actions ([#32](https://github.com/Flagsmith/flagsmith-backstage-plugin/issues/32)) ([813b242](https://github.com/Flagsmith/flagsmith-backstage-plugin/commit/813b2422baa5aa7141d51daa9b0970f4f722df03))
+
+
+### Dependency Updates
+
+* Update dependency react-router-dom to v6.30.6 [SECURITY] ([#29](https://github.com/Flagsmith/flagsmith-backstage-plugin/issues/29)) ([4eb6bda](https://github.com/Flagsmith/flagsmith-backstage-plugin/commit/4eb6bda4484a479f3a57057ff3f7fa35d72df145))
+
+
+### Other
+
+* Add Renovate with the shared preset ([#28](https://github.com/Flagsmith/flagsmith-backstage-plugin/issues/28)) ([a4aeac7](https://github.com/Flagsmith/flagsmith-backstage-plugin/commit/a4aeac7a4f1ff27614da53a09f18c44656d5161d))
+* remove release-please workflow ([#25](https://github.com/Flagsmith/flagsmith-backstage-plugin/issues/25)) ([a247a89](https://github.com/Flagsmith/flagsmith-backstage-plugin/commit/a247a89a0900b908cab1ea6ac90681f86be0b6b6))
+
 ## [0.3.0](https://github.com/Flagsmith/flagsmith-backstage-plugin/compare/v0.2.1...v0.3.0) (2026-02-24)
 
 
