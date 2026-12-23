@@ -1,4 +1,4 @@
-import { getFlagType, getValueType, truncateText, getErrorMessage } from './flagTypeHelpers';
+import { getFlagType, truncateText, getErrorMessage } from './flagTypeHelpers';
 
 describe('flagTypeHelpers', () => {
   describe('getFlagType', () => {
