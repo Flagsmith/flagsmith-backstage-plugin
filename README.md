@@ -104,7 +104,7 @@ spec:
 
 ### Prerequisites
 
-- Node.js 22+ (Node 24 has known ESM compatibility issues with Backstage)
+- Node.js 24.15+ (required by the Backstage toolchain)
 - Yarn
 - A Backstage application for testing
 
