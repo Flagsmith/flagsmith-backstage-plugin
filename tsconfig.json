@@ -1,12 +1,24 @@
 {
   "extends": "@backstage/cli/config/tsconfig.json",
-  "include": ["src"],
-  "exclude": ["node_modules", "**/node_modules/**", "dist", "dist-types"],
+  "include": [
+    "src",
+    "dev"
+  ],
+  "exclude": [
+    "node_modules",
+    "**/node_modules/**",
+    "dist",
+    "dist-types"
+  ],
   "compilerOptions": {
     "outDir": "dist-types",
     "rootDir": ".",
     "jsx": "react-jsx",
     "skipLibCheck": true,
-    "types": ["node", "jest", "webpack-env"]
+    "types": [
+      "node",
+      "jest",
+      "webpack-env"
+    ]
   }
 }
