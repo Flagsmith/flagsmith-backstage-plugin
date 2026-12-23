@@ -104,7 +104,7 @@ spec:
 
 ### Prerequisites
 
-- Node.js 24.15+ (required by the Backstage toolchain)
+- Node.js ^24.15.0 or >=26.13.0 (required by the Backstage toolchain)
 - Yarn
 - A Backstage application for testing
 
