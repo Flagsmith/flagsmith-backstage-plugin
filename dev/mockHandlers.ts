@@ -324,22 +324,22 @@ const mockUsageData = generateUsageData(103);
 
 export const handlers = [
   // Get project
-  rest.get('*/proxy/flagsmith/projects/:projectId/', (req, res, ctx) => {
+  rest.get('*/proxy/flagsmith/projects/:projectId/', (_req, res, ctx) => {
     return res(ctx.json(mockProject));
   }),
 
   // Get project environments
-  rest.get('*/proxy/flagsmith/projects/:projectId/environments/', (req, res, ctx) => {
+  rest.get('*/proxy/flagsmith/projects/:projectId/environments/', (_req, res, ctx) => {
     return res(ctx.json({ results: mockEnvironments }));
   }),
 
   // Get project tags
-  rest.get('*/proxy/flagsmith/projects/:projectId/tags/', (req, res, ctx) => {
+  rest.get('*/proxy/flagsmith/projects/:projectId/tags/', (_req, res, ctx) => {
     return res(ctx.json({ results: mockTags }));
   }),
 
   // Get project features
-  rest.get('*/proxy/flagsmith/projects/:projectId/features/', (req, res, ctx) => {
+  rest.get('*/proxy/flagsmith/projects/:projectId/features/', (_req, res, ctx) => {
     return res(ctx.json({ results: mockFeatures }));
   }),
 
